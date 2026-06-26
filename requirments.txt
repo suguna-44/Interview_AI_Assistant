@@ -1,0 +1,10 @@
+streamlit
+huggingface_hub
+streamlit-mic-recorder
+SpeechRecognition
+pyaudio
+sounddevice
+soundfile
+numpy
+torch
+transformers
